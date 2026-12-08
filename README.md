@@ -2,7 +2,7 @@
 
 **Software & Systems Engineer | Full-Stack, Data Infrastructure, Automation & Applied AI**
 
-Ankeny, Iowa · [Contact](mailto:prestonrstocks@outlook.com) · [LinkedIn](https://www.linkedin.com/in/preston-stocks/)
+Ankeny, Iowa · [LinkedIn](https://www.linkedin.com/in/preston-stocks/)
 
 I build maintainable software that connects business workflows, data and operational decisions. My experience spans technical discovery, architecture, implementation, production deployment and customer-facing engineering.
 
@@ -30,4 +30,4 @@ Most production work is maintained in private repositories. Authorized demonstra
 
 ## Get in touch
 
-[Email](mailto:prestonrstocks@outlook.com) · [LinkedIn](https://www.linkedin.com/in/preston-stocks/) · [PIGE](https://pige.live/)
+[LinkedIn](https://www.linkedin.com/in/preston-stocks/) · [PIGE](https://pige.live/)
