@@ -10,7 +10,7 @@ Available for fixed-scope software projects and short-term engineering contracts
 
 ## Selected work
 
-- **[PIGE](https://pige.live/)** — Independently built commodity market intelligence platform with multi-source data ingestion, calibrated multi-horizon forecasting, financial analytics, and a dedicated developer operations console.
+- **[PIGE](https://pige.live/)** — Commodity market intelligence platform with multi-source data ingestion, calibrated multi-horizon forecasting, financial analytics, and a dedicated developer operations console.
 - **Inventory automation** — Designed and deployed a barcode-driven workflow that reduced individual sensor processing time from approximately four minutes to ten seconds in deployment tests.
 - **Operational analytics and reporting** — Built livestock monitoring, predictive analytics, and automated reporting systems.
 - **TrialTime** — Outlook legal timekeeping proof of concept using Office.js and customer Exchange mailbox storage, evaluated by enterprise IT leadership.
